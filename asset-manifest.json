@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/elderly-health-assistant/static/css/main.0656fbf6.css",
+    "main.js": "/elderly-health-assistant/static/js/main.a61ece7b.js",
+    "index.html": "/elderly-health-assistant/index.html",
+    "main.0656fbf6.css.map": "/elderly-health-assistant/static/css/main.0656fbf6.css.map",
+    "main.a61ece7b.js.map": "/elderly-health-assistant/static/js/main.a61ece7b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0656fbf6.css",
+    "static/js/main.a61ece7b.js"
+  ]
+}

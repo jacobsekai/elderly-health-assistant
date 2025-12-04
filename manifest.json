@@ -1,0 +1,62 @@
+{
+  "short_name": "ElderCare Health",
+  "name": "ElderCare Health Assistant",
+  "description": "Senior-friendly healthcare application for managing heart disease, diabetes, arthritis, high blood pressure, and cancer screening.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4a86e8",
+  "background_color": "#f5f7fa",
+  "orientation": "portrait",
+  "categories": ["health", "medical", "lifestyle", "accessibility"],
+  "shortcuts": [
+    {
+      "name": "Symptom Checker",
+      "short_name": "Symptoms",
+      "description": "Check your symptoms and get guidance",
+      "url": "/#symptoms",
+      "icons": [{ "src": "symptom-icon.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Daily Check-in",
+      "short_name": "Check-in",
+      "description": "Complete your daily health check-in",
+      "url": "/#checkin",
+      "icons": [{ "src": "checkin-icon.png", "sizes": "192x192" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "type": "image/png",
+      "sizes": "1280x720",
+      "form_factor": "wide",
+      "label": "Dashboard view"
+    },
+    {
+      "src": "screenshot2.png",
+      "type": "image/png",
+      "sizes": "750x1334",
+      "form_factor": "narrow",
+      "label": "Mobile view"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
